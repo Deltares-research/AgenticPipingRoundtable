@@ -1,0 +1,18 @@
+{
+  "case_id": "example-section",
+  "sections": [
+    {
+      "section_id": "S1",
+      "inputs": {
+        "geometry.seepage_length": [{"value": 15.0, "unit": "m", "source": "example", "location": "n/a"}],
+        "geometry.sand_layer_thickness": [{"value": 2.0, "unit": "m", "source": "example", "location": "n/a"}],
+        "soil.d70": [{"value": 0.208, "unit": "mm", "source": "example", "location": "n/a"}],
+        "soil.intrinsic_permeability": [{"value": 1.0e-11, "unit": "m^2", "source": "example", "location": "n/a"}],
+        "model.resistance_coefficient_eta": [{"value": 0.25, "unit": "[-]", "source": "example", "location": "n/a"}],
+        "soil.submerged_particle_unit_weight": [{"value": 9.0, "unit": "kN/m3", "source": "example", "location": "n/a"}],
+        "hydraulic.water_unit_weight": [{"value": 9.81, "unit": "kN/m3", "source": "example", "location": "n/a"}],
+        "soil.bedding_angle": [{"value": 37.0, "unit": "deg", "source": "example", "location": "n/a"}]
+      }
+    }
+  ]
+}

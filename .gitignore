@@ -1,0 +1,29 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# private data and derived artefacts
+data/*
+!data/README.md
+.cache/
+case.json
+case.json.*
+output.*
+*.flox
+*.pdf
+agent_tests/
+reports/
+
+# environments / build
+venv/
+.venv*/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# deployment config with internal hostnames
+piping-roundtable-deployment.yaml

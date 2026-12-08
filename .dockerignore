@@ -1,0 +1,9 @@
+.env
+venv/
+.venv-deep/
+**/__pycache__/
+*.egg-info/
+agent_tests/
+*.flox
+output.*
+.pytest_cache/
